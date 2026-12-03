@@ -86,6 +86,56 @@
     transform: translateY(-1px);
   }
 
+  /* Landing (light theme) */
+  .lp {
+    @apply bg-white text-zinc-900;
+  }
+
+  .lp ::selection {
+    background-color: rgba(123, 47, 247, 0.18);
+    color: #18181b;
+  }
+
+  .lp-container {
+    @apply max-w-6xl mx-auto px-6 md:px-10;
+  }
+
+  .lp-section {
+    @apply py-20 md:py-28;
+  }
+
+  .lp-eyebrow {
+    @apply inline-block text-gold text-xs font-semibold tracking-[0.2em] uppercase mb-4;
+  }
+
+  .lp-h2 {
+    @apply font-display text-3xl md:text-5xl font-bold tracking-tight text-zinc-900 leading-[1.1];
+  }
+
+  .lp-lead {
+    @apply text-zinc-600 text-lg leading-relaxed;
+  }
+
+  .lp-card {
+    @apply bg-white border border-zinc-200 rounded-3xl;
+  }
+
+  .btn-lp {
+    @apply inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded-full text-sm font-semibold uppercase tracking-wider transition-all duration-200;
+  }
+
+  .btn-lp-primary {
+    @apply btn-lp bg-gold text-white hover:bg-gold-dark;
+  }
+
+  .btn-lp-dark {
+    @apply btn-lp bg-zinc-900 text-white hover:bg-zinc-700;
+  }
+
+  .btn-lp-ghost {
+    @apply btn-lp border border-zinc-300 text-zinc-900 hover:border-zinc-900;
+  }
+
   /* Blog MDX prose styles */
   .prose-fitzo {
     @apply text-white/70 leading-relaxed;

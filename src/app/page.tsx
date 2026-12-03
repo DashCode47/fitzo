@@ -1,31 +1,35 @@
-import Navbar from "@/components/sections/Navbar";
-import Hero from "@/components/sections/Hero";
-import Features from "@/components/sections/Features";
-import AppScreens from "@/components/sections/AppScreens";
-import VideoDemo from "@/components/sections/VideoDemo";
-import Customization from "@/components/sections/Customization";
-import HowItWorks from "@/components/sections/HowItWorks";
-import Rankings from "@/components/sections/Rankings";
-import Nutrition from "@/components/sections/Nutrition";
-import CrowdMeter from "@/components/sections/CrowdMeter";
-import CTA from "@/components/sections/CTA";
-import Footer from "@/components/sections/Footer";
+import Nav from "@/components/landing/Nav";
+import Hero from "@/components/landing/Hero";
+import AppTour from "@/components/landing/AppTour";
+import Video from "@/components/landing/Video";
+import Features from "@/components/landing/Features";
+import BrandConfigurator from "@/components/landing/BrandConfigurator";
+import CompletoPlan from "@/components/landing/CompletoPlan";
+import Steps from "@/components/landing/Steps";
+import Pricing from "@/components/landing/Pricing";
+import Faq from "@/components/landing/Faq";
+import FinalCta from "@/components/landing/FinalCta";
+import Footer from "@/components/landing/Footer";
+import JsonLd from "@/components/landing/JsonLd";
 
 export default function LandingPage() {
   return (
-    <main>
-      <Navbar />
-      <Hero />
-      <Features />
-      <AppScreens />
-      <VideoDemo />
-      <Customization />
-      <HowItWorks />
-      <Rankings />
-      <Nutrition />
-      <CrowdMeter />
-      <CTA />
+    <div className="lp min-h-screen">
+      <JsonLd />
+      <Nav />
+      <main>
+        <Hero />
+        <AppTour />
+        <Video />
+        <Features />
+        <BrandConfigurator />
+        <CompletoPlan />
+        <Steps />
+        <Pricing />
+        <Faq />
+        <FinalCta />
+      </main>
       <Footer />
-    </main>
+    </div>
   );
 }
